@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2B2D42,100:F2A93B&height=170&section=header&text=Mahadi%20Abubakar&fontColor=ffffff&fontSize=46&fontAlignY=40&desc=Data%20Analyst%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Business%20Intelligence&descAlignY=66&descSize=17" alt="Mahadi Abubakar, Data Analyst"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2B2D42,100:F2A93B&height=170&section=header&text=Mahadi%20Abubakar&fontColor=ffffff&fontSize=46&fontAlignY=40&desc=Data%20Analyst%20%E2%80%A2%20Business%20Intelligence&descAlignY=66&descSize=17" alt="Mahadi Abubakar, Data Analyst"/>
 
 <table>
 <tr>
