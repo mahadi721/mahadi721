@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:2B2D42,100:F2A93B&height=190&section=header&text=Mahadi%20Abubakar&fontColor=ffffff&fontSize=44&fontAlign=32&fontAlignY=34&desc=Data%20Analyst%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Business%20Intelligence&descAlign=34&descAlignY=56&descSize=17&rotate=-4" alt="Mahadi Abubakar, Data Analyst"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=0:2B2D42,100:F2A93B&height=170&section=header&text=Mahadi%20Abubakar&fontColor=ffffff&fontSize=46&fontAlignY=40&desc=Data%20Analyst%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Business%20Intelligence&descAlignY=66&descSize=17" alt="Mahadi Abubakar, Data Analyst"/>
 
 <table>
 <tr>
@@ -112,6 +112,6 @@ An interactive Excel dashboard of four years of furniture sales: KPIs with year-
 <img width="100%" src="https://ghchart.rshah.org/F2A93B/mahadi721" alt="GitHub contribution calendar for mahadi721 over the past year"/>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:F2A93B,100:2B2D42&height=90&section=footer&rotate=4" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=0:F2A93B,100:2B2D42&height=40&section=footer" alt=""/>
 
 <sub>Road barrier drawn from the "construction" icon of [Kubai Icons](https://github.com/kubai087/kubai-icons) (MIT).</sub>
