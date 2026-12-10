@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 16" width="720" height="120" role="img" aria-label="Long road barrier: projects under construction">
+  <!-- Widened from the "construction" icon of Kubai Icons (MIT), https://github.com/kubai087/kubai-icons -->
+  <style>
+    .rock { transform-origin: 48.0px 14px; animation: rock 3s ease-in-out infinite; }
+    @keyframes rock { 0%, 70%, 100% { transform: rotate(0deg); } 77% { transform: rotate(1.2deg); } 84% { transform: rotate(-0.9deg); } 91% { transform: rotate(0.4deg); } }
+  </style>
+  <defs>
+    <clipPath id="stripes"><path d="M-3.5 8L-1.5 8L4.5 2L2.5 2ZM0.5 8L2.5 8L8.5 2L6.5 2ZM4.5 8L6.5 8L12.5 2L10.5 2ZM8.5 8L10.5 8L16.5 2L14.5 2ZM12.5 8L14.5 8L20.5 2L18.5 2ZM16.5 8L18.5 8L24.5 2L22.5 2ZM20.5 8L22.5 8L28.5 2L26.5 2ZM24.5 8L26.5 8L32.5 2L30.5 2ZM28.5 8L30.5 8L36.5 2L34.5 2ZM32.5 8L34.5 8L40.5 2L38.5 2ZM36.5 8L38.5 8L44.5 2L42.5 2ZM40.5 8L42.5 8L48.5 2L46.5 2ZM44.5 8L46.5 8L52.5 2L50.5 2ZM48.5 8L50.5 8L56.5 2L54.5 2ZM52.5 8L54.5 8L60.5 2L58.5 2ZM56.5 8L58.5 8L64.5 2L62.5 2ZM60.5 8L62.5 8L68.5 2L66.5 2ZM64.5 8L66.5 8L72.5 2L70.5 2ZM68.5 8L70.5 8L76.5 2L74.5 2ZM72.5 8L74.5 8L80.5 2L78.5 2ZM76.5 8L78.5 8L84.5 2L82.5 2ZM80.5 8L82.5 8L88.5 2L86.5 2ZM84.5 8L86.5 8L92.5 2L90.5 2ZM88.5 8L90.5 8L96.5 2L94.5 2ZM92.5 8L94.5 8L100.5 2L98.5 2ZM96.5 8L98.5 8L104.5 2L102.5 2Z"/></clipPath>
+    <path id="board" d="M1 4.7C1 3.586 1 2.879 1.439 2.439C1.879 2 2.586 2 3.7 2L92.3 2C93.415 2 94.121 2 94.561 2.439C95 2.879 95 3.586 95 4.7L95 5.3C95 6.415 95 7.121 94.561 7.561C94.121 8 93.415 8 92.3 8L3.7 8C2.586 8 1.879 8 1.439 7.561C1 7.121 1 6.415 1 5.3Z"/>
+  </defs>
+  <g class="rock">
+    <path fill="#2B2D42" d="M6 9.75C6 9.336 6.336 9 6.75 9C7.164 9 7.5 9.336 7.5 9.75L7.5 13.25C7.5 13.707 7.207 14 6.75 14C6.293 14 6 13.707 6 13.25ZM30 9.75C30 9.336 30.336 9 30.75 9C31.164 9 31.5 9.336 31.5 9.75L31.5 13.25C31.5 13.707 31.207 14 30.75 14C30.293 14 30 13.707 30 13.25ZM64.5 9.75C64.5 9.336 64.836 9 65.25 9C65.664 9 66.0 9.336 66.0 9.75L66.0 13.25C66.0 13.707 65.707 14 65.25 14C64.793 14 64.5 13.707 64.5 13.25ZM88.5 9.75C88.5 9.336 88.836 9 89.25 9C89.664 9 90.0 9.336 90.0 9.75L90.0 13.25C90.0 13.707 89.707 14 89.25 14C88.793 14 88.5 13.707 88.5 13.25Z"/>
+    <use href="#board" fill="#F2A93B"/>
+    <use href="#board" fill="#2B2D42" clip-path="url(#stripes)"/>
+  </g>
+</svg>
